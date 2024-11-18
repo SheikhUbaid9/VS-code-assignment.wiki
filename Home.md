@@ -1,7 +1,7 @@
 Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource for understanding the project, its features, and how you can contribute.
 
 * 🌐 Overview
-* Visual Studio Code - OSS is the open-source foundation of the widely popular Visual Studio Code editor, developed collaboratively by Microsoft and the community. Released under the MIT license, it offers developers a robust platform for seamless coding.
+ Visual Studio Code - OSS is the open-source foundation of the widely popular Visual Studio Code editor, developed collaboratively by Microsoft and the community. Released under the MIT license, it offers developers a robust platform for seamless coding.
 * Key Features
 * 🛠️ Powerful Editing: Provides advanced code editing, navigation, and debugging tools.
 * 🔌 Extensibility: Customize your workflow with a rich model of extensions.
@@ -10,18 +10,19 @@ Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource f
 * ➡️ Check out the[ README](https://github.com/microsoft/vscode#readme) for a deeper dive into the project.
 
 * 📝 Documentation
-* Explore core resources to get started:
+Explore core resources to get started:
 * 📚 Latest Release Notes: Stay updated on new features and fixes.
 * 🔧 Developer Guide: Learn to build, test, and contribute to the project.
 * 📜 MIT License: Understand the legal permissions and responsibilities.
 * ➡️ Visit the[ Documentation Hub](https://github.com/microsoft/vscode/wiki) for more details.
 
 * 🤝 Contributing to VS Code
-* Ways to Contribute
+ Ways to Contribute
 * 🐛 Report Issues: Submit bug reports and feature requests on GitHub.
 * 📖 Improve Documentation: Add edits or propose new content.
 * 🔧 Submit Code: Help fix issues and add enhancements through pull requests.
-* Development Workflow
+
+Development Workflow
 * 🚀 Build & Run: Follow the[ Build Guide](https://github.com/microsoft/vscode/wiki/How-to-Contribute).
 * ✅ Coding Standards: Adhere to our[ Coding Guidelines](https://github.com/microsoft/vscode/wiki/Coding-Guidelines).
 * 🔍 Find Issues: Look for tasks tagged help wanted or good first issue.
@@ -31,7 +32,8 @@ Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource f
 * VS Code - OSS provides a robust development setup for contributors:
 * 🚀 Dev Containers: Launch preconfigured environments using Docker.
 * 🌐 GitHub Codespaces: Develop directly in the cloud.
-* Minimum Requirements
+
+ Minimum Requirements
 * 💾 Memory: 6 GB RAM (8 GB recommended).
 * 💻 Cores: At least 4.
 * ➡️ Check out the[ Dev Environment Setup](https://github.com/microsoft/vscode/wiki/Setting-up-your-Development-Environment) for step-by-step instructions.
