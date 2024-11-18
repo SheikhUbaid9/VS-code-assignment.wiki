@@ -1,6 +1,6 @@
 Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource for understanding the project, its features, and how you can contribute.
 
-* 🌐 Overview
+ 🌐** Overview**
  Visual Studio Code - OSS is the open-source foundation of the widely popular Visual Studio Code editor, developed collaboratively by Microsoft and the community. Released under the MIT license, it offers developers a robust platform for seamless coding.
 
  **Key Features**
@@ -11,14 +11,14 @@ Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource f
 * ➡️ Check out the[ README](https://github.com/microsoft/vscode#readme) for a deeper dive into the project.
 
  📝 **Documentation**
-Explore core resources to get started:
+
 * 📚 Latest Release Notes: Stay updated on new features and fixes.
 * 🔧 Developer Guide: Learn to build, test, and contribute to the project.
 * 📜 MIT License: Understand the legal permissions and responsibilities.
 * ➡️ Visit the[ Documentation Hub](https://github.com/microsoft/vscode/wiki) for more details.
 
  🤝** Contributing to VS Code**
- Ways to Contribute.
+
 * 🐛 Report Issues: Submit bug reports and feature requests on GitHub.
 * 📖 Improve Documentation: Add edits or propose new content.
 * 🔧 Submit Code: Help fix issues and add enhancements through pull requests.
