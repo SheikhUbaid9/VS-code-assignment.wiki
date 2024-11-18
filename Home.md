@@ -18,7 +18,7 @@ Explore core resources to get started:
 * ➡️ Visit the[ Documentation Hub](https://github.com/microsoft/vscode/wiki) for more details.
 
  🤝** Contributing to VS Code**
- Ways to Contribute
+ Ways to Contribute.
 * 🐛 Report Issues: Submit bug reports and feature requests on GitHub.
 * 📖 Improve Documentation: Add edits or propose new content.
 * 🔧 Submit Code: Help fix issues and add enhancements through pull requests.
