@@ -1,4 +1,4 @@
-****Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource for understanding the project, its features, and how you can contribute.
+****Welcome to the unofficial wiki for Visual Studio Code - OSS, your go-to resource for understanding the project, its features, and how you can contribute.
 
  # Overview
 
