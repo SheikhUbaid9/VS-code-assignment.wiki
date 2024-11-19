@@ -1,6 +1,6 @@
 Welcome to the official wiki for Visual Studio Code - OSS, your go-to resource for understanding the project, its features, and how you can contribute.
 
- 🌐** Overview**
+ 🌐**** Overview****
  Visual Studio Code - OSS is the open-source foundation of the widely popular Visual Studio Code editor, developed collaboratively by Microsoft and the community. Released under the MIT license, it offers developers a robust platform for seamless coding.
 
  **Key Features**
